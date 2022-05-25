@@ -1,14 +1,13 @@
-[[Tetris tutorial in C++ platform independent focused in game logic for beginners - Javilop](https://javilop.com/gamedev/tetris-tutorial-in-c-platform-independent-focused-in-game-logic-for-beginners/)](https://javilop.com/gamedev/tetris-tutorial-in-c-platform-independent-focused-in-game-logic-for-beginners/)
+[https://javilop.com/gamedev/tetris-tutorial-in-c-platform-independent-focused-in-game-logic-for-beginners/](https://javilop.com/gamedev/tetris-tutorial-in-c-platform-independent-focused-in-game-logic-for-beginners/)
 
 
-
-## MVC frame work
-## API Design
-   ### Doxygen 
+* MVC frame work
+* API Design
+* Doxygen 
    
-## Design Pattern
-   ### Singleton
-  ### Factory
+* Design Pattern
+ Singleton
+ Factory
 
  
 
